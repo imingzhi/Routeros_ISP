@@ -1,4 +1,4 @@
-# Generated on 2026-12-16 09:00:47
+# Generated on 2026-12-17 01:11:14
 # This script will auto-remove old entries and add new ones
 
 /ip firewall address-list
@@ -4740,15 +4740,7 @@ add list="ISP_Unicom" address=211.97.168.0/24 comment="中国联通"
 add list="ISP_Unicom" address=211.97.176.0/20 comment="中国联通"
 add list="ISP_Unicom" address=211.97.192.0/18 comment="中国联通"
 add list="ISP_Unicom" address=211.99.64.0/19 comment="中国联通"
-add list="ISP_Unicom" address=211.144.9.0/24 comment="中国联通"
-add list="ISP_Unicom" address=211.144.10.0/24 comment="中国联通"
-add list="ISP_Unicom" address=211.144.12.0/22 comment="中国联通"
-add list="ISP_Unicom" address=211.144.16.0/22 comment="中国联通"
-add list="ISP_Unicom" address=211.144.20.0/24 comment="中国联通"
-add list="ISP_Unicom" address=211.144.22.0/23 comment="中国联通"
-add list="ISP_Unicom" address=211.144.24.0/24 comment="中国联通"
-add list="ISP_Unicom" address=211.144.27.0/24 comment="中国联通"
-add list="ISP_Unicom" address=211.144.28.0/23 comment="中国联通"
+add list="ISP_Unicom" address=211.144.0.0/19 comment="中国联通"
 add list="ISP_Unicom" address=211.144.224.0/19 comment="中国联通"
 add list="ISP_Unicom" address=211.145.0.0/16 comment="中国联通"
 add list="ISP_Unicom" address=211.147.32.0/19 comment="中国联通"
@@ -6492,4 +6484,4 @@ add list="ISP_Mobile" address=223.122.0.0/16 comment="中国移动"
 add list="ISP_Mobile" address=223.123.128.0/17 comment="中国移动"
 add list="ISP_Mobile" address=223.124.0.0/14 comment="中国移动"
 
-# Total entries: 6480
+# Total entries: 6472
